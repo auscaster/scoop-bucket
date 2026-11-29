@@ -1,17 +1,17 @@
 {
   "architecture": {
     "64bit": {
-      "hash": "a64071139819572ce60fed432e3b81a6ee8ec953dac562da4d52fd8e2fdd12bf",
-      "url": "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-windows-amd64.exe#/ugt.exe"
+      "hash": "6f555b03646c47b418c4435de3c32d6de53ed9cf7b1f33cd18ffefb8e8a3b220",
+      "url": "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-windows-amd64.exe#/ugt.exe"
     },
     "arm64": {
-      "hash": "ad7d1041346f82716b616375b68ab18062de7470d5afe0d19182588f7c46cfa3",
-      "url": "https://github.com/usegeekthing/ugt/releases/download/v0.3.3/ugt-windows-arm64.exe#/ugt.exe"
+      "hash": "668e801bf5f34619e77ce45e46eee85055371a00f69f27036c7859f101eb354d",
+      "url": "https://github.com/usegeekthing/ugt/releases/download/v0.3.4/ugt-windows-arm64.exe#/ugt.exe"
     }
   },
   "bin": "ugt.exe",
   "description": "Get open-source GitHub projects running on your computer, with your AI app",
   "homepage": "https://usegeekthing.com",
   "license": "Apache-2.0",
-  "version": "0.3.3"
+  "version": "0.3.4"
 }
