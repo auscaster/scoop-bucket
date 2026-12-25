@@ -1,16 +1,16 @@
 {
-  "version": "2.5.14",
+  "version": "2.5.15",
   "description": "Deterministic protocol for multi-phase agent work.",
   "homepage": "https://auscaster.com/scafld",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_windows_amd64.exe#/scafld.exe",
-      "hash": "2d7f6e04d7fa32ec0c63b4874786185dab2d87af887069cf9eaccea49c8e73fc"
+      "url": "https://github.com/auscaster/scafld/releases/download/v2.5.15/scafld_2.5.15_windows_amd64.exe#/scafld.exe",
+      "hash": "e652e7d0b97c899c2f71eeb932bc47dccbc304ceaa5860f6ab6209d0b8f56159"
     },
     "arm64": {
-      "url": "https://github.com/auscaster/scafld/releases/download/v2.5.14/scafld_2.5.14_windows_arm64.exe#/scafld.exe",
-      "hash": "1044760844c3aaeeb3937f1bf2b2e9cb5799fc83c4d5571ecd8adc3d7f5ac939"
+      "url": "https://github.com/auscaster/scafld/releases/download/v2.5.15/scafld_2.5.15_windows_arm64.exe#/scafld.exe",
+      "hash": "612ffc8e6dedb15f3f330881144a790bc54b695cc1cdcb0cf63e87182b11a3a8"
     }
   },
   "bin": "scafld.exe",
